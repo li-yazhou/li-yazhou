@@ -1,4 +1,4 @@
-### Hi, I'm Yazhou Li 👋
+### Hi, I'm Yazhou Li
 
 Software developer focusing on **AI Agent Harness engineering** — agent loops, safety guardrails, MCP/ACP protocols, and trajectory evaluations.
 
